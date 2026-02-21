@@ -20,3 +20,19 @@ Claude Code 在本仓库中的变更记录。
   - 错误处理（三级错误 + 断点恢复）
   - 配置管理 + 部署脚本（install/uninstall/reinstall）
   - CLI 接口（run/scan/test 子命令）
+
+## [2026-02-21 18:00:00] - 完成 GCCPAuto 实现计划
+
+- 创建 `docs/plans/2026-02-21-gccp-automation-implementation.md`
+- 包含 10 个详细任务（TDD 方式）：
+  1. 项目基础设施（pyproject.toml、目录结构）
+  2. 配置管理模块
+  3. 日志模块
+  4. 错误定义模块
+  5. 重试装饰器
+  6. 数据模型
+  7. LLM 客户端
+  8. 状态机核心
+  9. CLI 入口
+  10. 部署脚本
+- 后续任务（11-24）需在 Windows 环境实现
